@@ -1,0 +1,14 @@
+C:\Users\lab_services_student\source\repos\IceTask1\IceTask1\bin\Debug\net10.0\IceTask1.exe
+C:\Users\lab_services_student\source\repos\IceTask1\IceTask1\bin\Debug\net10.0\IceTask1.deps.json
+C:\Users\lab_services_student\source\repos\IceTask1\IceTask1\bin\Debug\net10.0\IceTask1.runtimeconfig.json
+C:\Users\lab_services_student\source\repos\IceTask1\IceTask1\bin\Debug\net10.0\IceTask1.dll
+C:\Users\lab_services_student\source\repos\IceTask1\IceTask1\bin\Debug\net10.0\IceTask1.pdb
+C:\Users\lab_services_student\source\repos\IceTask1\IceTask1\obj\Debug\net10.0\IceTask1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\source\repos\IceTask1\IceTask1\obj\Debug\net10.0\IceTask1.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\source\repos\IceTask1\IceTask1\obj\Debug\net10.0\IceTask1.AssemblyInfo.cs
+C:\Users\lab_services_student\source\repos\IceTask1\IceTask1\obj\Debug\net10.0\IceTask1.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\IceTask1\IceTask1\obj\Debug\net10.0\IceTask1.dll
+C:\Users\lab_services_student\source\repos\IceTask1\IceTask1\obj\Debug\net10.0\refint\IceTask1.dll
+C:\Users\lab_services_student\source\repos\IceTask1\IceTask1\obj\Debug\net10.0\IceTask1.pdb
+C:\Users\lab_services_student\source\repos\IceTask1\IceTask1\obj\Debug\net10.0\IceTask1.genruntimeconfig.cache
+C:\Users\lab_services_student\source\repos\IceTask1\IceTask1\obj\Debug\net10.0\ref\IceTask1.dll
